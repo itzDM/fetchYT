@@ -47,7 +47,7 @@ def refresh_cache():
 
     for url in tracked_videos:
         try:
-            yt = YouTube(url)
+            yt = YouTube(url,use_oauth=False,allow_oauth_cache=True,client="ANDROID")
             cache[url] = {
                 "title": yt.title,
                 "thumbnail": yt.thumbnail_url,

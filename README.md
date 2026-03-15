@@ -1,6 +1,6 @@
 # FetchYT API
 
-A lightweight API built with FastAPI that fetches video and playlist data from YouTube using pytube.
+A lightweight API built with FastAPI that fetches video and playlist data from YouTube using pytubefix.
 
 This API is designed for websites that want to display YouTube video information without using the official YouTube Data API.
 
@@ -14,6 +14,10 @@ Features
 - Fast playlist fetching using parallel threads
 
 ---
+
+## Remote Deployment URL
+
+- https://fetchyt-9x0l.onrender.com
 
 ## Installation
 
